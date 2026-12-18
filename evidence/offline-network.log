@@ -1,0 +1,19 @@
+WarmupMap offline / network verification (P051-T011)
+generated: 2026-12-16T00:38:49.136Z
+browser: Chromium 160.0.8195.19 (Playwright)
+base URL: http://127.0.0.1:4173 (vite preview of dist/)
+
+requests recorded: 4
+GET document http://127.0.0.1:4173/
+GET script http://127.0.0.1:4173/assets/index-Bk2ik51_.js
+GET stylesheet http://127.0.0.1:4173/assets/index-Djyxyjaa.css
+GET script http://127.0.0.1:4173/assets/warmup.worker-D3so1j2A.js
+
+findings:
+- network audit: 4 requests recorded, 0 external
+- offline preset switch WM-B -> 0 lost: OK
+- offline preset switch WM-A -> 1,299 lost: OK
+- offline Worker recompute period 50 -> 649 lost: OK
+- offline report export (blob download, 649 lost): OK
+
+conclusion: all recorded requests are same-origin static assets (index, JS/CSS bundles, worker chunk) or blob: downloads; external requests = 0. After context.setOffline(true) the loaded page switched presets, recomputed in the Dedicated Worker and exported a report with no network. No service worker is shipped, so offline navigation to a fresh page load is not claimed.

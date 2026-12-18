@@ -1,0 +1,42 @@
+
+> warmupmap@1.0.0 memory:gate
+> node scripts/memory_gate.mjs
+
+memory_gate: MUTATION ACTIVE — expected leaves256 sig deliberately corrupted to 10000; this run MUST fail (R4-4 self-check)
+
+  ../../../../../tmp/warmupmap-memory-gate-eisEI9/memory_probe.mjs  69.6kb
+
+⚡ Done in 106ms
+
+=== memory_gate: leaves256 (--max-old-space-size=512) ===
+{"shape":"leaves256","nodes":256,"bars":200000,"status":"READY","sig":9999,"lost":9999,"ms":26263,"heapUsedMiB":27,"heapTotalMiB":157,"rssMiB":314,"estimateMiB":12,"peakValueArrays":1,"legal":true,"legalError":null,"warning0":null}
+memory_gate: FAIL leaves256: sig 9999 != expected 10000
+
+=== memory_gate: chain256 (--max-old-space-size=512) ===
+{"shape":"chain256","nodes":256,"bars":200000,"status":"READY","sig":9999,"lost":9999,"ms":15594,"heapUsedMiB":29,"heapTotalMiB":158,"rssMiB":244,"estimateMiB":30,"peakValueArrays":4,"legal":true,"legalError":null,"warning0":"[INSUFFICIENT_INDICATOR] indicator \"n20\" (SMA10000 on 1m) never defines: it needs 209980 bars of history but its series has 200000; it is not required, so the Strategy Gate is unaffected."}
+
+=== memory_gate: chain256mh (--max-old-space-size=512) ===
+{"shape":"chain256mh","nodes":256,"bars":200000,"status":"READY","sig":25599,"lost":25599,"ms":25878,"heapUsedMiB":27,"heapTotalMiB":157,"rssMiB":265,"estimateMiB":30,"peakValueArrays":4,"legal":true,"legalError":null,"warning0":null}
+
+=== memory_gate: layered (--max-old-space-size=512) ===
+{"shape":"layered","nodes":256,"bars":200000,"status":"READY","sig":15000,"lost":15000,"ms":40020,"heapUsedMiB":27,"heapTotalMiB":158,"rssMiB":319,"estimateMiB":24,"peakValueArrays":3,"legal":true,"legalError":null,"warning0":null}
+
+=== memory_gate: comb (--max-old-space-size=512) ===
+{"shape":"comb","nodes":256,"bars":200000,"status":"READY","sig":63873,"lost":63873,"ms":15376,"heapUsedMiB":27,"heapTotalMiB":158,"rssMiB":264,"estimateMiB":30,"peakValueArrays":4,"legal":true,"legalError":null,"warning0":null}
+
+=== memory_gate: shared (--max-old-space-size=512) ===
+{"shape":"shared","sharedEqualsDuplicated":true,"status":"READY","sig":80,"lost":80,"heapUsedMiB":7,"rssMiB":73,"estimateMiB":0,"peakValueArrays":5,"legal":true,"legalError":null,"warning0":null}
+
+=== memory_gate: holey-chain (--max-old-space-size=512) ===
+{"shape":"holey-chain","nodes":256,"bars":200000,"status":"INVALID_INPUT","sig":null,"lost":200000,"ms":7183,"heapUsedMiB":31,"heapTotalMiB":161,"rssMiB":249,"estimateMiB":3167,"peakValueArrays":4,"legal":false,"legalError":"CLOSE_OUT_OF_RANGE","warning0":"WORKING_SET_TOO_LARGE at indicators: estimated peak working set 3320994304 bytes (3167.1 MiB; 4 live value arrays at peak) exceeds the 268435456-byte (256.0 MiB) working-set budget; the analysis was rejected before any indicator computation instead of risking a heap abort"}
+
+=== memory_gate summary ===
+shape        exit  status         sig     lost    heapUsedMiB  rssMiB  estimateMiB  peakArrays  ms      verdict
+leaves256    0     READY          9999    9999    27           314     12           1           26263   FAIL
+chain256     0     READY          9999    9999    29           244     30           4           15594   PASS
+chain256mh   0     READY          25599   25599   27           265     30           4           25878   PASS
+layered      0     READY          15000   15000   27           319     24           3           40020   PASS
+comb         0     READY          63873   63873   27           264     30           4           15376   PASS
+shared       0     READY          80      80      7            73      0            5           -       PASS
+holey-chain  0     INVALID_INPUT  -       200000  31           249     3167         4           7183    PASS
+memory_gate: 1 shape(s) failed

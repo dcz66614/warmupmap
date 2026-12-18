@@ -1,0 +1,25 @@
+INFO F3w direct analyzeWarmup 500k status=READY sig=19 ms=6296
+PASS F3w direct completes READY READY
+
+<--- Last few GCs --->
+
+[229097:0x1cbe9000]    15293 ms: Mark-Compact 579.9 (710.4) -> 466.6 (595.5) MB, pooled: 99 MB, 647.44 / 0.00 ms  (average mu = 0.374, current mu = 0.309) allocation failure; scavenge might not succeed
+[229097:0x1cbe9000]    16657 ms: Mark-Compact 721.6 (850.6) -> 551.6 (680.5) MB, pooled: 99 MB, 757.33 / 0.00 ms  (average mu = 0.415, current mu = 0.445) allocation failure; scavenge might not succeed
+
+FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory
+----- Native stack trace -----
+
+ 1: 0x942e80  [node]
+ 2: 0x75f71e node::OOMErrorHandler(char const*, v8::OOMDetails const&) [node]
+ 3: 0xc9a1e0  [node]
+ 4: 0xc9a2cf  [node]
+ 5: 0xf3dba5  [node]
+ 6: 0xf4f50c  [node]
+ 7: 0xf249c3  [node]
+ 8: 0xef9b14  [node]
+ 9: 0xee0ad7  [node]
+10: 0x1134b33  [node]
+11: 0x1134ced  [node]
+12: 0x13de62f  [node]
+13: 0x1b069b6  [node]
+Aborted

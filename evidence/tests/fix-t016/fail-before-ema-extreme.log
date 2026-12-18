@@ -1,0 +1,3 @@
+$ node fix_t016_probe.mjs ema-extreme (pre-T016 code, HEAD 2ceeab1)
+{"mode":"ema-extreme","out":[null,null,null],"expected":-5.666666666666665e+307,"finite":false,"close":false}
+exit=1

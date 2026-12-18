@@ -1,0 +1,5 @@
+INFO F3w direct analyzeWarmup 500k status=READY sig=19 ms=3306
+PASS F3w direct completes READY READY
+INFO F3w executeAnalysis 500k {"ok":true,"report":{"schema":"warmupmap.report/1","inputDigest":"63a0a6773269d5ff88e7436ac259d4487de007ffc282f4002256e1708b77a960","baseSeriesId":"base","evaluation":{"start":1767605400000,"end":1779 ms=7240
+PASS F3w Worker pipeline completes 
+SUMMARY pass=2 fail=0

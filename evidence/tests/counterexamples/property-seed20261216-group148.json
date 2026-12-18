@@ -1,0 +1,211 @@
+{
+  "seed": 20261216,
+  "group": 148,
+  "input": {
+    "schema": "warmupmap.spec/1",
+    "baseSeriesId": "base",
+    "evaluation": {
+      "start": 1767259800000,
+      "end": 1767346200000
+    },
+    "series": [
+      {
+        "id": "base",
+        "timeframe": "30m",
+        "bars": [
+          {
+            "openAt": 1767346200000,
+            "closeAt": 1767348000000,
+            "availableAt": 1767348900000,
+            "close": 117.01239934653044
+          },
+          {
+            "openAt": 1767353400000,
+            "closeAt": 1767355200000,
+            "availableAt": 1767356100000,
+            "close": 116.62570549167694
+          },
+          {
+            "openAt": 1767355200000,
+            "closeAt": 1767357000000,
+            "availableAt": 1767357000000,
+            "close": 116.95236647490414
+          },
+          {
+            "openAt": 1767358800000,
+            "closeAt": 1767360600000,
+            "availableAt": 1767361500000,
+            "close": 116.92765621732923
+          },
+          {
+            "openAt": 1767447000000,
+            "closeAt": 1767448800000,
+            "availableAt": 1767448800000,
+            "close": 116.2747767845169
+          },
+          {
+            "openAt": 1767448800000,
+            "closeAt": 1767450600000,
+            "availableAt": 1767451500000,
+            "close": 116.33748822543774
+          },
+          {
+            "openAt": 1767450600000,
+            "closeAt": 1767452400000,
+            "availableAt": 1767625200000,
+            "close": 117.33650106165562
+          },
+          {
+            "openAt": 1767452400000,
+            "closeAt": 1767454200000,
+            "availableAt": 1767454260000,
+            "close": 117.67414010751997
+          },
+          {
+            "openAt": 1767456000000,
+            "closeAt": 1767457800000,
+            "availableAt": 1767457860000,
+            "close": 118.39955275053164
+          },
+          {
+            "openAt": 1767463200000,
+            "closeAt": 1767465000000,
+            "availableAt": 1767508200000,
+            "close": 118.39955275053164
+          },
+          {
+            "openAt": 1767465000000,
+            "closeAt": 1767466800000,
+            "availableAt": 1767469500000,
+            "close": 118.84140300670644
+          },
+          {
+            "openAt": 1767466800000,
+            "closeAt": 1767468600000,
+            "availableAt": 1767469500000,
+            "close": 118.91156115997589
+          },
+          {
+            "openAt": 1767468600000,
+            "closeAt": 1767470400000,
+            "availableAt": 1767643200000,
+            "close": 118.91156115997589
+          },
+          {
+            "openAt": 1767472200000,
+            "closeAt": 1767474000000,
+            "availableAt": 1767474060000,
+            "close": 118.82717985525734
+          },
+          {
+            "openAt": 1767474000000,
+            "closeAt": 1767475800000,
+            "availableAt": 1767478500000,
+            "close": 118.50647133171566
+          },
+          {
+            "openAt": 1767562200000,
+            "closeAt": 1767564000000,
+            "availableAt": 1767564000000,
+            "close": 118.50647133171566
+          },
+          {
+            "openAt": 1767564000000,
+            "closeAt": 1767565800000,
+            "availableAt": 1767609000000,
+            "close": 118.82978341633462
+          },
+          {
+            "openAt": 1767565800000,
+            "closeAt": 1767567600000,
+            "availableAt": 1767567600000,
+            "close": 118.82978341633462
+          },
+          {
+            "openAt": 1767567600000,
+            "closeAt": 1767569400000,
+            "availableAt": 1767569700000,
+            "close": 118.29507561488086
+          },
+          {
+            "openAt": 1767569400000,
+            "closeAt": 1767571200000,
+            "availableAt": 1767744000000,
+            "close": 118.29507561488086
+          },
+          {
+            "openAt": 1767657600000,
+            "closeAt": 1767659400000,
+            "availableAt": 1767659460000,
+            "close": 119.26244367696354
+          },
+          {
+            "openAt": 1767661200000,
+            "closeAt": 1767663000000,
+            "availableAt": 1767665700000,
+            "close": 119.33176607951532
+          },
+          {
+            "openAt": 1767668400000,
+            "closeAt": 1767670200000,
+            "availableAt": 1767670500000,
+            "close": 118.38674331253405
+          },
+          {
+            "openAt": 1767670200000,
+            "closeAt": 1767672000000,
+            "availableAt": 1767672300000,
+            "close": 118.14186083411809
+          },
+          {
+            "openAt": 1767672000000,
+            "closeAt": 1767673800000,
+            "availableAt": 1767673860000,
+            "close": 117.47080850949523
+          }
+        ]
+      }
+    ],
+    "indicators": [
+      {
+        "id": "ind-0",
+        "kind": "SMA",
+        "input": {
+          "type": "field",
+          "seriesId": "base",
+          "field": "close"
+        },
+        "period": 20,
+        "minHistoryBars": 130
+      },
+      {
+        "id": "ind-1",
+        "kind": "SMA",
+        "input": {
+          "type": "field",
+          "seriesId": "base",
+          "field": "close"
+        },
+        "period": 13
+      },
+      {
+        "id": "ind-2",
+        "kind": "EMA",
+        "input": {
+          "type": "field",
+          "seriesId": "base",
+          "field": "close"
+        },
+        "period": 35
+      }
+    ],
+    "strategy": {
+      "requiredIndicators": [
+        "ind-1"
+      ],
+      "signalTiming": "bar_close",
+      "executionTiming": "next_bar_open"
+    }
+  },
+  "error": "AssertionError: expected 1767478500000 to be greater than or equal to 1767643200000"
+}

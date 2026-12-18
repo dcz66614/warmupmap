@@ -1,0 +1,336 @@
+{
+  "environment": {
+    "node": "v24.22.1",
+    "platform": "linux x64",
+    "cpu": "AMD EPYC 9D25 126-Core Processor",
+    "cpuCount": 4,
+    "totalMemoryGiB": 7.81,
+    "browser": "Chromium 160.0.8195.19 (Playwright, E2E browser)",
+    "measuredAt": "2026-12-16T00:42:16.620Z",
+    "loadAverageAtStart": [
+      4.96,
+      5.98,
+      4.96
+    ],
+    "method": "esbuild bundle of scripts/benchmark-core.ts importing src/core/analyze.ts; 3 warmup + 30 timed analyzeWarmup runs per tier; wall = performance.now, CPU = process.cpuUsage (user+system); percentiles nearest-rank; large tier also times the executeAnalysis worker pipeline (2 warmup + 10 runs, wall p50/max, informational)"
+  },
+  "allWithinTarget": true,
+  "tiers": [
+    {
+      "id": "large-50k",
+      "label": "50,000 base + 10,000 informative + 32 indicator nodes",
+      "baseBars": 50000,
+      "informativeBars": 10000,
+      "indicatorNodes": 32,
+      "requiredIndicators": 4,
+      "targetP95Ms": 2000,
+      "reportStatus": "READY",
+      "inputDigest": "f467b1fa3c2d42e43a3f7d23bd440f567300aa5ce3ec9a1b1b37c4b5727ed946",
+      "warmupRuns": 3,
+      "runs": 30,
+      "wallClockMs": {
+        "p50": 365.9556819999998,
+        "p95": 789.801594999999,
+        "max": 805.4727289999992
+      },
+      "cpuTimeMs": {
+        "p50": 329.89,
+        "p95": 400.426,
+        "max": 433.672
+      },
+      "p95WithinTarget": true,
+      "rawTimings": [
+        {
+          "wallMs": 652.7387570000001,
+          "cpuMs": 400.426
+        },
+        {
+          "wallMs": 558.0381609999995,
+          "cpuMs": 346.021
+        },
+        {
+          "wallMs": 381.27667199999996,
+          "cpuMs": 341.343
+        },
+        {
+          "wallMs": 324.9329980000002,
+          "cpuMs": 329.299
+        },
+        {
+          "wallMs": 407.9874970000001,
+          "cpuMs": 381.115
+        },
+        {
+          "wallMs": 365.9556819999998,
+          "cpuMs": 372.793
+        },
+        {
+          "wallMs": 424.1533220000001,
+          "cpuMs": 324.887
+        },
+        {
+          "wallMs": 318.1738169999999,
+          "cpuMs": 318.472
+        },
+        {
+          "wallMs": 315.3036400000001,
+          "cpuMs": 320.663
+        },
+        {
+          "wallMs": 327.4335920000003,
+          "cpuMs": 335.251
+        },
+        {
+          "wallMs": 356.4579909999993,
+          "cpuMs": 343.626
+        },
+        {
+          "wallMs": 376.2872619999998,
+          "cpuMs": 341.568
+        },
+        {
+          "wallMs": 403.8896020000002,
+          "cpuMs": 433.672
+        },
+        {
+          "wallMs": 335.5214219999998,
+          "cpuMs": 326.091
+        },
+        {
+          "wallMs": 317.20126100000016,
+          "cpuMs": 321.178
+        },
+        {
+          "wallMs": 313.77919699999984,
+          "cpuMs": 323.884
+        },
+        {
+          "wallMs": 316.649625,
+          "cpuMs": 323.203
+        },
+        {
+          "wallMs": 763.1008340000008,
+          "cpuMs": 337.423
+        },
+        {
+          "wallMs": 789.801594999999,
+          "cpuMs": 329.89
+        },
+        {
+          "wallMs": 311.42010500000106,
+          "cpuMs": 320.332
+        },
+        {
+          "wallMs": 349.25840099999914,
+          "cpuMs": 339.888
+        },
+        {
+          "wallMs": 658.8985209999992,
+          "cpuMs": 339.344
+        },
+        {
+          "wallMs": 805.4727289999992,
+          "cpuMs": 328.747
+        },
+        {
+          "wallMs": 779.982172,
+          "cpuMs": 319.335
+        },
+        {
+          "wallMs": 391.711616999999,
+          "cpuMs": 323.448
+        },
+        {
+          "wallMs": 336.953907000001,
+          "cpuMs": 328.375
+        },
+        {
+          "wallMs": 707.8444180000006,
+          "cpuMs": 316.96
+        },
+        {
+          "wallMs": 399.3084719999988,
+          "cpuMs": 344.259
+        },
+        {
+          "wallMs": 329.0121259999996,
+          "cpuMs": 331.318
+        },
+        {
+          "wallMs": 329.5517039999995,
+          "cpuMs": 336.995
+        }
+      ],
+      "pipeline": {
+        "warmupRuns": 2,
+        "runs": 10,
+        "ok": true,
+        "wallClockMs": {
+          "p50": 866.5341170000029,
+          "max": 1695.2043699999995
+        },
+        "rawWallMs": [
+          1136.3495970000004,
+          1309.4842940000017,
+          1695.2043699999995,
+          1120.203390999999,
+          757.2400890000026,
+          746.0445160000017,
+          797.808692999999,
+          866.5341170000029,
+          740.6454819999999,
+          1292.8867830000017
+        ]
+      },
+      "note": "input generation excluded from timing (workload built once in 82 ms; timed region is analyzeWarmup only, 16105 ms total incl. warmup and timed runs)"
+    },
+    {
+      "id": "medium-10k",
+      "label": "10,000 base + 2,000 informative + 16 indicator nodes",
+      "baseBars": 10000,
+      "informativeBars": 2000,
+      "indicatorNodes": 16,
+      "requiredIndicators": 2,
+      "targetP95Ms": 500,
+      "reportStatus": "READY",
+      "inputDigest": "d0db41367efd91d8610cae8e971512330e17fea2f804c5504224be9af63172c8",
+      "warmupRuns": 3,
+      "runs": 30,
+      "wallClockMs": {
+        "p50": 72.35650099999839,
+        "p95": 182.48565900000176,
+        "max": 194.20140099999844
+      },
+      "cpuTimeMs": {
+        "p50": 64.576,
+        "p95": 77.564,
+        "max": 163.418
+      },
+      "p95WithinTarget": true,
+      "rawTimings": [
+        {
+          "wallMs": 77.9103670000004,
+          "cpuMs": 73.754
+        },
+        {
+          "wallMs": 90.60264100000131,
+          "cpuMs": 61.334
+        },
+        {
+          "wallMs": 59.32560999999987,
+          "cpuMs": 55.494
+        },
+        {
+          "wallMs": 88.62865500000044,
+          "cpuMs": 55.974
+        },
+        {
+          "wallMs": 70.26832399999694,
+          "cpuMs": 57.099
+        },
+        {
+          "wallMs": 72.35650099999839,
+          "cpuMs": 57.562
+        },
+        {
+          "wallMs": 60.79050199999983,
+          "cpuMs": 61.965
+        },
+        {
+          "wallMs": 182.48565900000176,
+          "cpuMs": 163.418
+        },
+        {
+          "wallMs": 109.05919599999834,
+          "cpuMs": 77.564
+        },
+        {
+          "wallMs": 69.61472499999945,
+          "cpuMs": 70.452
+        },
+        {
+          "wallMs": 73.77403300000151,
+          "cpuMs": 66.945
+        },
+        {
+          "wallMs": 67.58413500000097,
+          "cpuMs": 65.275
+        },
+        {
+          "wallMs": 70.77940999999919,
+          "cpuMs": 69.418
+        },
+        {
+          "wallMs": 96.62240400000155,
+          "cpuMs": 67.371
+        },
+        {
+          "wallMs": 106.05220400000326,
+          "cpuMs": 66.833
+        },
+        {
+          "wallMs": 194.20140099999844,
+          "cpuMs": 67.848
+        },
+        {
+          "wallMs": 81.54271499999959,
+          "cpuMs": 56.632
+        },
+        {
+          "wallMs": 57.19257500000094,
+          "cpuMs": 56.426
+        },
+        {
+          "wallMs": 57.96868800000084,
+          "cpuMs": 58.314
+        },
+        {
+          "wallMs": 57.39483800000016,
+          "cpuMs": 57.41
+        },
+        {
+          "wallMs": 65.50018400000044,
+          "cpuMs": 64.576
+        },
+        {
+          "wallMs": 87.21140300000116,
+          "cpuMs": 64.49
+        },
+        {
+          "wallMs": 68.5963410000004,
+          "cpuMs": 66.863
+        },
+        {
+          "wallMs": 73.60894600000029,
+          "cpuMs": 70.862
+        },
+        {
+          "wallMs": 69.32057499999792,
+          "cpuMs": 67.623
+        },
+        {
+          "wallMs": 74.36918400000286,
+          "cpuMs": 69.196
+        },
+        {
+          "wallMs": 67.82854100000259,
+          "cpuMs": 64.246
+        },
+        {
+          "wallMs": 65.88160600000265,
+          "cpuMs": 64.089
+        },
+        {
+          "wallMs": 74.27706600000238,
+          "cpuMs": 69.594
+        },
+        {
+          "wallMs": 89.88886199999979,
+          "cpuMs": 59.432
+        }
+      ],
+      "pipeline": null,
+      "note": "input generation excluded from timing (workload built once in 2 ms; timed region is analyzeWarmup only, 2694 ms total incl. warmup and timed runs)"
+    }
+  ]
+}

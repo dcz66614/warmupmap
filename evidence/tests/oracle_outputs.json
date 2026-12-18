@@ -1,0 +1,418 @@
+{
+  "generatedBy": "tests/oracle/wm-scenarios.test.ts (P051-T003)",
+  "conventions": [
+    "C-RSI-CONST",
+    "C-LOSS-NOSIGNAL",
+    "C-STATUS-NOSIGNAL",
+    "C-USABLE-OOR",
+    "C-EXEC-SCOPE",
+    "C-REQHIST",
+    "C-AVAIL-WINDOWMAX",
+    "C-STABLE-PROPAGATION",
+    "C-FINITE-RESULT"
+  ],
+  "scenarios": {
+    "WM-A": {
+      "inputSha256": "98d49cae0bb8c6f81e984c787233260b1fd181d92817c5c3e89e2d565a78bc9f",
+      "report": {
+        "status": "READY",
+        "baseSeriesId": "base-30m",
+        "evaluation": {
+          "start": "2026-01-05T09:30:00Z",
+          "end": "2027-01-01T16:00:00Z"
+        },
+        "strategyEffectiveAt": "2026-05-22T16:00:00Z",
+        "firstSignalBar": {
+          "index": 1299,
+          "closeAt": "2026-05-22T16:00:00Z"
+        },
+        "firstExecutableBar": {
+          "index": 1300,
+          "openAt": "2026-05-25T09:30:00Z"
+        },
+        "totalEvaluationBars": 3380,
+        "warmupLostBars": 1299,
+        "warmupLostRate": 0.3843195266272189,
+        "signalEligibleBars": 2081,
+        "executableBars": 2080,
+        "executionLagBars": 1,
+        "indicatorResults": [
+          {
+            "id": "daily-sma-100",
+            "kind": "SMA",
+            "timeframe": "1D",
+            "period": 100,
+            "firstDefinedIndex": 99,
+            "usableIndex": 99,
+            "firstDefinedAt": "2026-05-22T16:00:00Z",
+            "firstUsableAt": "2026-05-22T16:00:00Z",
+            "requiredHistoryBars": 100,
+            "rootBarsToFirstDefined": 100,
+            "rootBarsToUsable": 100,
+            "stabilityPolicy": "FORMULA_ONLY",
+            "status": "DEFINED"
+          }
+        ]
+      }
+    },
+    "WM-B": {
+      "inputSha256": "e9f1892747f7357164dad7096d17f497d4ab497cf3b03cf99f9ffa86fc100621",
+      "report": {
+        "status": "READY",
+        "baseSeriesId": "base-30m",
+        "evaluation": {
+          "start": "2026-01-05T09:30:00Z",
+          "end": "2027-01-01T16:00:00Z"
+        },
+        "strategyEffectiveAt": "2026-01-02T16:00:00Z",
+        "firstSignalBar": {
+          "index": 1299,
+          "closeAt": "2026-01-02T16:00:00Z"
+        },
+        "firstExecutableBar": {
+          "index": 1300,
+          "openAt": "2026-01-05T09:30:00Z"
+        },
+        "totalEvaluationBars": 3380,
+        "warmupLostBars": 0,
+        "warmupLostRate": 0,
+        "signalEligibleBars": 3380,
+        "executableBars": 3380,
+        "executionLagBars": 1,
+        "indicatorResults": [
+          {
+            "id": "daily-sma-100",
+            "kind": "SMA",
+            "timeframe": "1D",
+            "period": 100,
+            "firstDefinedIndex": 99,
+            "usableIndex": 99,
+            "firstDefinedAt": "2026-01-02T16:00:00Z",
+            "firstUsableAt": "2026-01-02T16:00:00Z",
+            "requiredHistoryBars": 100,
+            "rootBarsToFirstDefined": 100,
+            "rootBarsToUsable": 100,
+            "stabilityPolicy": "FORMULA_ONLY",
+            "status": "DEFINED"
+          }
+        ]
+      }
+    },
+    "WM-C": {
+      "inputSha256": "51922241cc6148713a15c4e483b85160333718d3a4376f07321707b085434ec5",
+      "report": {
+        "status": "READY",
+        "baseSeriesId": "base-30m",
+        "evaluation": {
+          "start": "2026-01-05T09:30:00Z",
+          "end": "2027-01-01T16:00:00Z"
+        },
+        "strategyEffectiveAt": "2026-05-22T16:00:00Z",
+        "firstSignalBar": {
+          "index": 1299,
+          "closeAt": "2026-05-22T16:00:00Z"
+        },
+        "firstExecutableBar": {
+          "index": 1300,
+          "openAt": "2026-05-25T09:30:00Z"
+        },
+        "totalEvaluationBars": 3380,
+        "warmupLostBars": 1299,
+        "warmupLostRate": 0.3843195266272189,
+        "signalEligibleBars": 2081,
+        "executableBars": 2080,
+        "executionLagBars": 1,
+        "indicatorResults": [
+          {
+            "id": "daily-sma-100",
+            "kind": "SMA",
+            "timeframe": "1D",
+            "period": 100,
+            "firstDefinedIndex": 99,
+            "usableIndex": 99,
+            "firstDefinedAt": "2026-05-22T16:00:00Z",
+            "firstUsableAt": "2026-05-22T16:00:00Z",
+            "requiredHistoryBars": 100,
+            "rootBarsToFirstDefined": 100,
+            "rootBarsToUsable": 100,
+            "stabilityPolicy": "FORMULA_ONLY",
+            "status": "DEFINED"
+          },
+          {
+            "id": "intraday-sma-20",
+            "kind": "SMA",
+            "timeframe": "30m",
+            "period": 20,
+            "firstDefinedIndex": 19,
+            "usableIndex": 19,
+            "firstDefinedAt": "2026-01-06T13:00:00Z",
+            "firstUsableAt": "2026-01-06T13:00:00Z",
+            "requiredHistoryBars": 20,
+            "rootBarsToFirstDefined": 20,
+            "rootBarsToUsable": 20,
+            "stabilityPolicy": "FORMULA_ONLY",
+            "status": "DEFINED"
+          }
+        ]
+      }
+    },
+    "WM-D15": {
+      "inputSha256": "390f7e796d01de5af2d0aa317f27aafd406b157d0ca3f84981eb9eb17ec459ae",
+      "report": {
+        "status": "READY",
+        "baseSeriesId": "base-30m",
+        "evaluation": {
+          "start": "2026-01-05T09:30:00Z",
+          "end": "2027-01-01T16:00:00Z"
+        },
+        "strategyEffectiveAt": "2026-05-22T16:15:00Z",
+        "firstSignalBar": {
+          "index": 1300,
+          "closeAt": "2026-05-25T10:00:00Z"
+        },
+        "firstExecutableBar": {
+          "index": 1301,
+          "openAt": "2026-05-25T10:00:00Z"
+        },
+        "totalEvaluationBars": 3380,
+        "warmupLostBars": 1300,
+        "warmupLostRate": 0.38461538461538464,
+        "signalEligibleBars": 2080,
+        "executableBars": 2079,
+        "executionLagBars": 1,
+        "indicatorResults": [
+          {
+            "id": "daily-sma-100",
+            "kind": "SMA",
+            "timeframe": "1D",
+            "period": 100,
+            "firstDefinedIndex": 99,
+            "usableIndex": 99,
+            "firstDefinedAt": "2026-05-22T16:15:00Z",
+            "firstUsableAt": "2026-05-22T16:15:00Z",
+            "requiredHistoryBars": 100,
+            "rootBarsToFirstDefined": 100,
+            "rootBarsToUsable": 100,
+            "stabilityPolicy": "FORMULA_ONLY",
+            "status": "DEFINED"
+          }
+        ]
+      }
+    },
+    "WM-DCross": {
+      "inputSha256": "33e5bd1c225e73c7580ee62d5a589804bf521bcc64260a708c446bccf04a827c",
+      "report": {
+        "status": "READY",
+        "baseSeriesId": "base-30m",
+        "evaluation": {
+          "start": "2026-01-05T09:30:00Z",
+          "end": "2027-01-01T16:00:00Z"
+        },
+        "strategyEffectiveAt": "2026-05-25T10:15:00Z",
+        "firstSignalBar": {
+          "index": 1301,
+          "closeAt": "2026-05-25T10:30:00Z"
+        },
+        "firstExecutableBar": {
+          "index": 1302,
+          "openAt": "2026-05-25T10:30:00Z"
+        },
+        "totalEvaluationBars": 3380,
+        "warmupLostBars": 1301,
+        "warmupLostRate": 0.3849112426035503,
+        "signalEligibleBars": 2079,
+        "executableBars": 2078,
+        "executionLagBars": 1,
+        "indicatorResults": [
+          {
+            "id": "daily-sma-100",
+            "kind": "SMA",
+            "timeframe": "1D",
+            "period": 100,
+            "firstDefinedIndex": 99,
+            "usableIndex": 99,
+            "firstDefinedAt": "2026-05-25T10:15:00Z",
+            "firstUsableAt": "2026-05-25T10:15:00Z",
+            "requiredHistoryBars": 100,
+            "rootBarsToFirstDefined": 100,
+            "rootBarsToUsable": 100,
+            "stabilityPolicy": "FORMULA_ONLY",
+            "status": "DEFINED"
+          }
+        ]
+      }
+    },
+    "WM-E": {
+      "inputSha256": "7ade0f0d1bc8ecd90392f67c5db1ba8e3cb3548fa7e4d31f168a65249770b1fd",
+      "report": {
+        "status": "READY",
+        "baseSeriesId": "base-30m",
+        "evaluation": {
+          "start": "2026-01-05T09:30:00Z",
+          "end": "2026-01-06T05:30:00Z"
+        },
+        "strategyEffectiveAt": "2026-01-06T00:00:00Z",
+        "firstSignalBar": {
+          "index": 28,
+          "closeAt": "2026-01-06T00:00:00Z"
+        },
+        "firstExecutableBar": {
+          "index": 29,
+          "openAt": "2026-01-06T00:00:00Z"
+        },
+        "totalEvaluationBars": 40,
+        "warmupLostBars": 28,
+        "warmupLostRate": 0.7,
+        "signalEligibleBars": 12,
+        "executableBars": 11,
+        "executionLagBars": 1,
+        "indicatorResults": [
+          {
+            "id": "sma-20",
+            "kind": "SMA",
+            "timeframe": "30m",
+            "period": 20,
+            "firstDefinedIndex": 19,
+            "usableIndex": 19,
+            "firstDefinedAt": "2026-01-05T19:30:00Z",
+            "firstUsableAt": "2026-01-05T19:30:00Z",
+            "requiredHistoryBars": 20,
+            "rootBarsToFirstDefined": 20,
+            "rootBarsToUsable": 20,
+            "stabilityPolicy": "FORMULA_ONLY",
+            "status": "DEFINED"
+          },
+          {
+            "id": "sma-10-of-sma-20",
+            "kind": "SMA",
+            "timeframe": "30m",
+            "period": 10,
+            "firstDefinedIndex": 28,
+            "usableIndex": 28,
+            "firstDefinedAt": "2026-01-06T00:00:00Z",
+            "firstUsableAt": "2026-01-06T00:00:00Z",
+            "requiredHistoryBars": 29,
+            "rootBarsToFirstDefined": 29,
+            "rootBarsToUsable": 29,
+            "stabilityPolicy": "FORMULA_ONLY",
+            "status": "DEFINED"
+          }
+        ]
+      }
+    },
+    "WM-F1": {
+      "inputSha256": "739d9ae6a1b9cc16127d2499bfe55d7766872af4e6f8bac0427062d41f1a9ac5",
+      "report": {
+        "status": "INSUFFICIENT_HISTORY",
+        "baseSeriesId": "base-30m",
+        "evaluation": {
+          "start": "2026-01-05T09:30:00Z",
+          "end": "2026-03-13T16:00:00Z"
+        },
+        "strategyEffectiveAt": null,
+        "firstSignalBar": null,
+        "firstExecutableBar": null,
+        "totalEvaluationBars": 650,
+        "warmupLostBars": 650,
+        "warmupLostRate": 1,
+        "signalEligibleBars": 0,
+        "executableBars": 0,
+        "executionLagBars": null,
+        "indicatorResults": [
+          {
+            "id": "daily-sma-100",
+            "kind": "SMA",
+            "timeframe": "1D",
+            "period": 100,
+            "firstDefinedIndex": null,
+            "usableIndex": null,
+            "firstDefinedAt": null,
+            "firstUsableAt": null,
+            "requiredHistoryBars": 100,
+            "rootBarsToFirstDefined": null,
+            "rootBarsToUsable": null,
+            "stabilityPolicy": "FORMULA_ONLY",
+            "status": "INSUFFICIENT_HISTORY"
+          }
+        ]
+      }
+    },
+    "WM-F2": {
+      "inputSha256": "6e029cb910b751a0575772bde6ea9493001ea564bfe08940383775bb46974c93",
+      "report": {
+        "status": "NO_EXECUTABLE_BAR",
+        "baseSeriesId": "base-30m",
+        "evaluation": {
+          "start": "2026-01-05T09:30:00Z",
+          "end": "2026-05-22T16:00:00Z"
+        },
+        "strategyEffectiveAt": "2026-05-22T16:00:00Z",
+        "firstSignalBar": {
+          "index": 1299,
+          "closeAt": "2026-05-22T16:00:00Z"
+        },
+        "firstExecutableBar": null,
+        "totalEvaluationBars": 1300,
+        "warmupLostBars": 1299,
+        "warmupLostRate": 0.9992307692307693,
+        "signalEligibleBars": 1,
+        "executableBars": 0,
+        "executionLagBars": null,
+        "indicatorResults": [
+          {
+            "id": "daily-sma-100",
+            "kind": "SMA",
+            "timeframe": "1D",
+            "period": 100,
+            "firstDefinedIndex": 99,
+            "usableIndex": 99,
+            "firstDefinedAt": "2026-05-22T16:00:00Z",
+            "firstUsableAt": "2026-05-22T16:00:00Z",
+            "requiredHistoryBars": 100,
+            "rootBarsToFirstDefined": 100,
+            "rootBarsToUsable": 100,
+            "stabilityPolicy": "FORMULA_ONLY",
+            "status": "DEFINED"
+          }
+        ]
+      }
+    },
+    "WM-F3": {
+      "inputSha256": "1df7c9a8a19423816ce702d29759177236568d72d2f3a96dbe3509c3ee46338e",
+      "report": {
+        "status": "NO_EXECUTABLE_BAR",
+        "baseSeriesId": "base-30m",
+        "evaluation": {
+          "start": "2026-01-05T09:30:00Z",
+          "end": "2026-05-22T16:00:00Z"
+        },
+        "strategyEffectiveAt": "2026-05-25T10:15:00Z",
+        "firstSignalBar": null,
+        "firstExecutableBar": null,
+        "totalEvaluationBars": 1300,
+        "warmupLostBars": 1300,
+        "warmupLostRate": 1,
+        "signalEligibleBars": 0,
+        "executableBars": 0,
+        "executionLagBars": null,
+        "indicatorResults": [
+          {
+            "id": "daily-sma-100",
+            "kind": "SMA",
+            "timeframe": "1D",
+            "period": 100,
+            "firstDefinedIndex": 99,
+            "usableIndex": 99,
+            "firstDefinedAt": "2026-05-25T10:15:00Z",
+            "firstUsableAt": "2026-05-25T10:15:00Z",
+            "requiredHistoryBars": 100,
+            "rootBarsToFirstDefined": 100,
+            "rootBarsToUsable": 100,
+            "stabilityPolicy": "FORMULA_ONLY",
+            "status": "DEFINED"
+          }
+        ]
+      }
+    }
+  }
+}

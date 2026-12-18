@@ -1,0 +1,24 @@
+PASS F3 input validate-legal (64MiB timeframe label) 
+
+<--- Last few GCs --->
+
+[228882:0x163e5000]     3804 ms: Mark-Compact 568.1 (698.2) -> 396.6 (527.4) MB, pooled: 2 MB, 469.27 / 0.00 ms  (average mu = 0.572, current mu = 0.381) allocation failure; scavenge might not succeed
+[228882:0x163e5000]     4924 ms: Mark-Compact 779.1 (909.9) -> 523.8 (652.4) MB, pooled: 4 MB, 695.89 / 0.00 ms  (average mu = 0.459, current mu = 0.379) allocation failure; scavenge might not succeed
+
+FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory
+----- Native stack trace -----
+
+ 1: 0x942e80  [node]
+ 2: 0x75f71e node::OOMErrorHandler(char const*, v8::OOMDetails const&) [node]
+ 3: 0xc9a1e0  [node]
+ 4: 0xc9a2cf  [node]
+ 5: 0xf3dba5  [node]
+ 6: 0xf4f50c  [node]
+ 7: 0xf249c3  [node]
+ 8: 0xef9b14  [node]
+ 9: 0xee0ad7  [node]
+10: 0x1134b33  [node]
+11: 0x1134ced  [node]
+12: 0x13de62f  [node]
+13: 0x1b069b6  [node]
+Aborted

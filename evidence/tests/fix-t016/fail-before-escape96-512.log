@@ -1,0 +1,19 @@
+$ node --max-old-space-size=512 fix_t016_probe.mjs escape96 (pre-T016 code, HEAD 2ceeab1)
+file:///tmp/fix_t016_probe.mjs:1171
+  const str = (value) => emit(JSON.stringify(value));
+                                   ^
+
+RangeError: Invalid string length
+    at JSON.stringify (<anonymous>)
+    at str (file:///tmp/fix_t016_probe.mjs:1171:36)
+    at file:///tmp/fix_t016_probe.mjs:1187:5
+    at Array.forEach (<anonymous>)
+    at emitCanonicalInput (file:///tmp/fix_t016_probe.mjs:1182:16)
+    at computeInputDigest (file:///tmp/fix_t016_probe.mjs:1244:3)
+    at inputDigest (file:///tmp/fix_t016_probe.mjs:1272:55)
+    at analyzeWarmup (file:///tmp/fix_t016_probe.mjs:1380:18)
+    at file:///tmp/fix_t016_probe.mjs:1497:18
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+
+Node.js v24.22.1
+exit=1

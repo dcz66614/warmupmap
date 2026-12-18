@@ -1,0 +1,38 @@
+[
+  {
+    "mutant": "M1-signal-openAt",
+    "file": "src/core/analyze.ts",
+    "change": "const signalIndex = base.bars.findIndex((b) => b.closeAt >= strategyEffectiveAt);  =>  const signalIndex = base.bars.findIndex((b) => b.openAt >= strategyEffectiveAt);",
+    "killed": true,
+    "exitCode": 1,
+    "summary": [
+      " Test Files  2 failed | 2 passed (4)",
+      "      Tests  27 failed | 72 passed (99)"
+    ],
+    "firstFailures": []
+  },
+  {
+    "mutant": "M2-lost-le",
+    "file": "src/core/analyze.ts",
+    "change": "const warmupLostBars = evalBars.filter((b) => b.closeAt < signalBar.closeAt).length;  =>  const warmupLostBars = evalBars.filter((b) => b.closeAt <= signalBar.closeAt).length;",
+    "killed": true,
+    "exitCode": 1,
+    "summary": [
+      " Test Files  2 failed | 2 passed (4)",
+      "      Tests  22 failed | 77 passed (99)"
+    ],
+    "firstFailures": []
+  },
+  {
+    "mutant": "M3-ema-seed-first-value",
+    "file": "src/core/indicators.ts",
+    "change": "let ema = seedSum / period;  =>  let ema = values[0] as number;",
+    "killed": true,
+    "exitCode": 1,
+    "summary": [
+      " Test Files  2 failed | 2 passed (4)",
+      "      Tests  10 failed | 89 passed (99)"
+    ],
+    "firstFailures": []
+  }
+]

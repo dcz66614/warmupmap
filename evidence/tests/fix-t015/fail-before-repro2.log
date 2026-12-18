@@ -1,0 +1,30 @@
+INFO F1 SMA2 values [null,500000000000000.1,0.15,0,0]
+INFO F1 exact window mean at 3 5e-26
+PASS F1 kernel value at 3 differs from exact window mean kernel=0 exact=5e-26
+PASS F1 abs error within documented history-scale bound 0.0625 err=5e-26
+PASS F1 bar0 perturbation changes kernel value at 3 with0=5e-26
+PASS F1 input validate-legal 
+INFO F1 report fields (bar0=1e15) {"status":"READY","gate":1767240000000,"sig":3,"exec":4,"lost":3,"results":[["DEFINED",1767261600000,1767240000000]]}
+PASS F1 report fields invariant under bar0 perturbation {"status":"READY","gate":1767240000000,"sig":3,"exec":4,"lost":3,"results":[["DEFINED",1767261600000,1767240000000]]}
+PASS F1 gate at 04:00Z sig=3 exec=4 
+INFO F2 RSI at 2/1075/1076/1100 100 100 50 50
+PASS F2 RSI starts at 100 
+PASS F2 RSI flips to 50 by index 1100 (underflow) v1100=50
+INFO F2 report status=READY sig=2 lost=2 rsiStatus=DEFINED
+PASS F2 report READY with signal at first defined index 2 
+INFO F2b RSI5 at 5 / last 75 50
+PASS F2b RSI5 initial 75 
+PASS F2b RSI5 decays to 50 on flat tail (ratio lost) last=50
+INFO F5 EMA(1) status=READY sig=3 exec=4 lost=3 fua=1767240000000
+PASS F5 EMA(1) gate ignores late bar0 (N3 refinement) 
+INFO F5 RSI_WILDER(1) status=READY sig=3 exec=4 lost=3 fua=1767240000000
+PASS F5 RSI_WILDER(1) gate ignores late bar0 (N3 refinement) 
+INFO F5 EMA(2) contrast status=NO_EXECUTABLE_BAR sig=undefined lost=6
+PASS F5 EMA(2) postponed by late bar0 (full prefix) sig=undefined
+INFO F6 executeAnalysis threw RangeError: Invalid time value
+FAIL F6 structured outcome (no throw) RangeError: Invalid time value
+PASS F6 raw year-overflow rejected by validate YEAR_OUT_OF_RANGE
+PASS F3 input validate-legal (64MiB timeframe label) 
+INFO F3 analyzeWarmup status=READY sig=0 exec=1 ms=8358
+PASS F3 READY report produced READY
+SUMMARY pass=17 fail=1

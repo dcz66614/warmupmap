@@ -1,0 +1,6 @@
+[FAIL] 11. mutation case A prose-after-verdict: pre-T017 unanchored gate PASS (false green); anchored gate FAIL (correct; old predicate as recorded)
+[PASS] 11. mutation case B clean verdict: pre-T017 unanchored gate PASS; anchored gate PASS (correct; old predicate as recorded)
+[FAIL] 11. mutation case C prose-only, no anchored verdict: pre-T017 unanchored gate PASS (false green); anchored gate FAIL (correct; old predicate as recorded)
+[FAIL] 11. mutation case D open P1, no prose: pre-T017 unanchored gate FAIL; anchored gate FAIL (correct; old predicate as recorded)
+item11 mutation probe: old gate false-green in 2/4 cases; anchored gate correct in 4/4
+item11 mutation probe: OK

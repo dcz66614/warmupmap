@@ -1,0 +1,104 @@
+{
+  "tool": "OSV API (api.osv.dev/v1/querybatch) — npm audit endpoint is blocked by the VM egress policy (403 policy_denied, see npm-audit.json)",
+  "date": "2026-12-14",
+  "packagesQueried": 215,
+  "vulnerablePackages": [
+    {
+      "package": "@vitest/mocker",
+      "version": "3.2.7",
+      "dev": true,
+      "vulns": [
+        {
+          "id": "GHSA-82fw-gwwq-j7x9",
+          "summary": "",
+          "severity": []
+        },
+        {
+          "id": "GHSA-qxg6-89mg-rqv8",
+          "summary": "",
+          "severity": []
+        }
+      ]
+    },
+    {
+      "package": "glob",
+      "version": "10.5.0",
+      "dev": true,
+      "vulns": [
+        {
+          "id": "GHSA-3g3m-2fjr-6pw4",
+          "summary": "",
+          "severity": []
+        },
+        {
+          "id": "GHSA-c6wh-w8c3-cv3g",
+          "summary": "",
+          "severity": []
+        }
+      ]
+    },
+    {
+      "package": "minimatch",
+      "version": "10.2.6",
+      "dev": true,
+      "vulns": [
+        {
+          "id": "GHSA-c859-jr93-m5j4",
+          "summary": "",
+          "severity": []
+        },
+        {
+          "id": "GHSA-g3hv-75wg-m249",
+          "summary": "",
+          "severity": []
+        }
+      ]
+    },
+    {
+      "package": "minimatch",
+      "version": "9.0.9",
+      "dev": true,
+      "vulns": [
+        {
+          "id": "GHSA-c859-jr93-m5j4",
+          "summary": "",
+          "severity": []
+        },
+        {
+          "id": "GHSA-g3hv-75wg-m249",
+          "summary": "",
+          "severity": []
+        }
+      ]
+    },
+    {
+      "package": "tinypool",
+      "version": "1.1.1",
+      "dev": true,
+      "vulns": [
+        {
+          "id": "GHSA-5gmw-xhrv-c9v3",
+          "summary": "",
+          "severity": []
+        },
+        {
+          "id": "GHSA-85c8-ppgw-ccpr",
+          "summary": "",
+          "severity": []
+        }
+      ]
+    },
+    {
+      "package": "vitest",
+      "version": "3.2.7",
+      "dev": true,
+      "vulns": [
+        {
+          "id": "GHSA-82fw-gwwq-j7x9",
+          "summary": "",
+          "severity": []
+        }
+      ]
+    }
+  ]
+}

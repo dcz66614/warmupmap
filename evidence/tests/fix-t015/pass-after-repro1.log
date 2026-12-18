@@ -1,0 +1,27 @@
+PASS SMA period=4294967296 no-throw [null,null,null,null,null]
+PASS SMA period=4294967297 no-throw [null,null,null,null,null]
+PASS SMA period=1000000000000 no-throw [null,null,null,null,null]
+PASS SMA period=Infinity no-throw [null,null,null,null,null]
+PASS SMA period=NaN no-throw [null,null,null,null,null]
+PASS SMA period=7 no-throw [null,null,null,null,null]
+PASS SMA period=5 no-throw [null,null,null,null,30]
+PASS SMA period=1 no-throw [10,20,30,40,50]
+PASS EMA period=2^32 no-throw [null,null,null,null,null]
+PASS RSI_WILDER period=2^32 no-throw [null,null,null,null,null]
+PASS SMA3 values [null,null,20,30,40]
+PASS analyzeWarmup period=2^32 no-throw INSUFFICIENT_HISTORY
+PASS holey-chain estimate over budget estimatedBytes=3320994304 intervalBytes=3289600000
+PASS holey-chain structured rejection WORKING_SET_TOO_LARGE at indicators: estimated peak working set 3320994304 bytes (3167.1 MiB; 4 live value arrays at pea
+PASS envelope inside flat pricing intervalBytes=4096
+PASS envelope outside worst-case pricing intervalBytes=576000 expected=576000
+PASS legal tree estimate under budget estimatedBytes=101924864
+INFO moderate-holey estimatedBytes=260524288 budget=268435456 peakValueBytes=2560000 seriesBytes=684288 intervalBytes=257280000
+INFO moderate-holey status=READY warning0=
+PASS moderate-holey no abort (structured outcome) READY
+INFO sma2mh-chain estimatedBytes=260524288 budget=268435456 intervalBytes=257280000
+INFO sma2mh-chain status=INVALID_INPUT warning0=WORKING_SET_TOO_LARGE at indicators: estimated peak working set 260524288 bytes (248.5 MiB; 4 live value arrays at peak) is within the 268435456-byte (256.0 MiB) working-set budget, but the runtime valid-run cap was exceeded; the analysis was aborted after 2072178 cumulative created valid-runs (full, stable, and effective run lists counted as created) exceeded the 2071806-run working-set cap instead of risking a heap abort
+PASS sma2mh-chain structured outcome (no abort/throw) INVALID_INPUT
+INFO sma1-chain estimatedBytes=260524288 budget=268435456 intervalBytes=257280000
+INFO sma1-chain status=READY warning0=
+PASS sma1-chain structured outcome (no abort/throw) READY
+SUMMARY pass=20 fail=0

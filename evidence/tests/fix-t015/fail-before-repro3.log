@@ -1,0 +1,19 @@
+INFO N1 EMA3 MIN values [null,null,5e-324,0,0]
+PASS N1 EMA3 seed is MIN v2=5e-324
+PASS N1 EMA3 decays to 0 (finding reproduced) v3=0 v4=0
+PASS N1 stable formulation preserves MIN ema=5e-324
+PASS N1 report READY sig=2 READY
+INFO N1b RSI2 seed MIN [null,null,50]
+PASS N1b RSI2 seed rounds gain to 0 -> 50 (finding reproduced) rsi2=50
+PASS N2 input validate-legal (3MiB label, 200 nodes) 
+PASS N2 analysis READY READY
+INFO N2 exportReport threw RangeError: Invalid string length
+PASS N2 exportReport throws RangeError (finding reproduced) Invalid string length
+INFO F6b analyzeWarmup direct status=READY
+PASS F6b exportReport throws on out-of-range epoch (finding reproduced) Invalid time value
+INFO F6c fractional epoch via Worker {"ok":true,"report":{"schema":"warmupmap.report/1","inputDigest":"358a4de8c2a22528e3e95cced4f8c7423f183c825a8cfe93c07ab9bd14327e8f","baseSeriesId":"base","evaluation":{"start":1767605400000,"end":1767605580000},"totalEvaluationBars":3,"indi
+INFO F3w direct analyzeWarmup 500k status=READY sig=19 ms=8508
+PASS F3w direct completes READY READY
+INFO F3w executeAnalysis 500k {"ok":true,"report":{"schema":"warmupmap.report/1","inputDigest":"63a0a6773269d5ff88e7436ac259d4487de007ffc282f4002256e1708b77a960","baseSeriesId":"base","evaluation":{"start":1767605400000,"end":1779 ms=10227
+PASS F3w Worker pipeline completes 
+SUMMARY pass=11 fail=0

@@ -1,0 +1,22 @@
+
+> warmupmap@1.0.0 verify:release
+> node scripts/verify_release.mjs
+
+verify_release: IMPLEMENTATION_PLAN section 12.2 checklist (14 items)
+
+[PASS] 1. 四份规格实体归档且章节一致 — 4 entities present (PROJECT_BOOK.md:30043B, PROJECT_BOOK.docx:54705B, IMPLEMENTATION_PLAN.md:34310B, IMPLEMENTATION_PLAN.docx:56454B); docx/md anchors agree
+[PASS] 2. npm ci 在干净工作区成功 — npm ci --dry-run exit 0 (lockfile v3, 220 entries); every README command resolves to a real script/file
+[PASS] 3. typecheck、unit、Oracle、build、E2E 全部通过 — typecheck exit 0; unit/oracle exit 0 (380 tests); build exit 0; e2e exit 0 (22 tests); memory:gate exit 0
+[PASS] 4. WM-A/WM-B 真值复核 — WM-A lost 1299/3380 rate 38.43% sig 1299 exec 1300; WM-B lost 0 (expected 1299/3380/38.43%/1299/1300 and 0)
+[PASS] 5. no-lookahead 和 next-bar-open 回归通过 — WM-A exec = sig + 1 (next-bar-open); WM-D15 delayed availability postpones signal to 1300; WM-DCross next-session availability postpones to 1301; WM-F1 insufficient history invents no signal; WM-F2 signal on last bar cannot execute; WM-F3 gate after data end has no signal bar
+[PASS] 6. 离线网络检查通过 — no network/persistence APIs or external URLs in src (22 files) or dist bundle; offline E2E spec present and green under item 3
+[PASS] 7. 性能报告真实生成 — measured 2026-12-15T00:18:33.426Z (load 3.56/3.86/2.9); large-50k wall p95 651.78ms / CPU p95 665.86ms <= 2000ms; medium-10k wall p95 128.14ms / CPU p95 99.90ms <= 500ms; 30 raw timings per tier, report carries the same numbers
+[PASS] 8. MIT、第三方依赖许可证和 notices 完整 — LICENSE MIT (Chengze Du); notices fresh per generate_notices --check; 213 package rows incl. scheduler/@types/node/@vitest/coverage-v8 spot-checks
+[PASS] 9. 无密钥、个人数据或遥测代码 — 40 source/doc files scanned: no credential patterns, email addresses, or telemetry endpoints
+[FAIL] 10. 源码包、Git commit、manifest、SHA256 一致 — working tree dirty at verification start (1 paths); commit before verifying the freeze source
+[FAIL] 11. 所有 P0/P1 关闭；P2 登记 — latest verdict evidence/reviews/CODEX_CONFIRMATION.md is P0=0 P1=4 (open P0/P1 remain); FIX-T015 F2 RSI rescaling missing; FIX-T015 F3 streaming SHA-256 missing; FIX-T015 label-length caps missing; FIX-T015 item-11 mutation self-check log missing FAIL evidence; FIX-T015 regression tests missing
+[PASS] 12. Muse 集成审查完成 — S4 closed by independent re-review R4 (P0=P1=0); review chain R1-R4 on disk; memory gate 7/7 PASS recorded
+[PASS] 13. Google Drive 文件和证据可读取 — 10 archive inputs + 6 screenshots present and readable locally (Drive read-back performed by coordinator at archive time)
+[PASS] 14. GPT 终审 FINAL_VERDICT: PASS — final-review package ready: 4 spec entities + R1-R4 reviews (S4 P0=P1=0) + evidence complete; GPT FINAL_VERDICT is recorded after the T014 freeze submission
+
+verify_release: 12/14 checklist items PASS; FAILING: 10, 11

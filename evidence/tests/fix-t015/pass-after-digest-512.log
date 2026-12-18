@@ -1,0 +1,4 @@
+FAIL F3 input validate-legal (64MiB timeframe label) [{"code":"LABEL_TOO_LONG","path":"series[0].timeframe","message":"timeframe is 67108864 characters, exceeding the 64-character label limit"},{"code":"MISSING_REFERENCE","path":"baseSeriesId","message"
+INFO F3 analyzeWarmup status=READY sig=0 exec=1 ms=3502
+PASS F3 READY report produced READY
+SUMMARY pass=1 fail=1

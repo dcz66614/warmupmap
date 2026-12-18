@@ -1,0 +1,17 @@
+INFO F2 RSI at 1075/1076/1100 100 100 100
+PASS F2 RSI(2) stays 100 at index 1076 (was 50) 
+INFO F2b RSI5 at 3306 / last 75 75
+PASS F2b RSI(5) holds 75 on flat tail (was 74.987739 at 3306, 50 at end) 
+PASS F2c subnormal seed RSI(2) = 100 (was 50) [null,null,100]
+PASS F2d 100k-step flat tail stays 100 
+INFO N1 EMA3 MIN values [null,null,5e-324,5e-324,5e-324]
+PASS N1 EMA(3) preserves MIN_VALUE (was [.., MIN, 0, 0]) 
+PASS F3 64MiB timeframe rejected LABEL_TOO_LONG (was validate-legal) LABEL_TOO_LONG,MISSING_REFERENCE,MISSING_REFERENCE
+PASS F3 programmatic 64MiB-label analysis READY (streaming digest) READY
+PASS N2 200 nodes at label caps validate 
+PASS N2 exportReport succeeds and parses at label caps (was RangeError) length=107072
+INFO F6 executeAnalysis outcome {"ok":false,"errors":[{"code":"YEAR_OUT_OF_RANGE","path":"","message":"epoch ms 9000000000000000 resolves to a UTC year outside 0000-9999 and cannot be represented in the warmupmap.spec/1 four-digit-y
+PASS F6 structured YEAR_OUT_OF_RANGE (was RangeError throw) 
+PASS F6 NaN openAt structured INVALID_TIME {"ok":false,"errors":[{"code":"INVALID_TIME","path":"","message":"epoch ms NaN is not a finite integer millisecond instant and cannot be represented in the warm
+PASS F6 fractional epoch structured INVALID_TIME (was silent truncation) 
+SUMMARY pass=12 fail=0
